@@ -1,16 +1,42 @@
-# React + Vite
+# String Generator 🔤
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic string generator web application built using React, Tailwind CSS, and hooks. It allows users to generate random strings with a clean and responsive UI.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Generate random strings instantly
+* Customize string length
+* Real-time updates using React hooks
+* Responsive UI with Tailwind CSS
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React (Vite)
+* JavaScript
+* Tailwind CSS
+* React Hooks
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/frontstyle-with-ritika/String-Generator.git
+cd String-Generator
+npm install
+npm run dev
+```
+
+## 📸 Preview
+
+<img width="1920" height="867" alt="ss" src="https://github.com/user-attachments/assets/4b690f55-f43d-4a5e-b477-6f54762ebbd5" />
+
+
+## 🎯 Learning Outcomes
+
+* Practiced React hooks (useState, useEffect)
+* Improved UI design using Tailwind CSS
+* Understood component-based architecture
+
+## 👩‍💻 Author
+
+Ritika Rastogi
+
